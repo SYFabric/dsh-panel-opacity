@@ -35,6 +35,21 @@ DSH 原本只有**一个**底色 token 在管这三块：
 
 ---
 
+## 下载
+
+两条路，任选：
+
+- **直接下 zip**：到 [Releases](https://github.com/SYFabric/dsh-panel-opacity/releases/latest) 取 `dsh-panel-opacity-1.0.0.zip`，解压得到 `dsh-panel-opacity/` 目录
+- **git clone**：
+
+  ```bash
+  git clone https://github.com/SYFabric/dsh-panel-opacity.git
+  ```
+
+不用装依赖、不用构建，解压出来就是能直接安装的插件目录。
+
+---
+
 ## 安装
 
 插件本质是一个 bundle 包：`package.json` 里的 `dsh.bundle.patch` 指向 `cordis.patch.yml`，`dsh.client` 声明浏览器半侧入口。

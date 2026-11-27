@@ -4,6 +4,22 @@
   "private": true,
   "type": "module",
   "description": "Separate opacity sliders for the chat column, the composer, the Windows title bar and the sidebar column.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "opacity",
+    "transparency",
+    "electron",
+    "css"
+  ],
+  "license": "MIT",
+  "author": "SYFabric",
+  "homepage": "https://github.com/SYFabric/dsh-panel-opacity#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SYFabric/dsh-panel-opacity.git"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",

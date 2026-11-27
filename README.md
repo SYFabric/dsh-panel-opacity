@@ -35,34 +35,43 @@ DSH 原本只有**一个**底色 token 在管这三块：
 
 ---
 
-## 下载
-
-两条路，任选：
-
-- **直接下 zip**：到 [Releases](https://github.com/SYFabric/dsh-panel-opacity/releases/latest) 取 `dsh-panel-opacity-1.0.0.zip`，解压得到 `dsh-panel-opacity/` 目录
-- **git clone**：
-
-  ```bash
-  git clone https://github.com/SYFabric/dsh-panel-opacity.git
-  ```
-
-不用装依赖、不用构建，解压出来就是能直接安装的插件目录。
-
----
-
 ## 安装
+
+已发布到 npm：**`dsh-panel-opacity@1.0.1`**
 
 插件本质是一个 bundle 包：`package.json` 里的 `dsh.bundle.patch` 指向 `cordis.patch.yml`，`dsh.client` 声明浏览器半侧入口。
 
-### 方式一：本地目录（已验证）
+### 方式一：插件窗口输入包名（推荐）
+
+DSH 侧边栏 → **插件** → 右上角 **添加插件**，输入框里填：
+
+```
+dsh-panel-opacity
+```
+
+按回车确认，装好后按 `Ctrl+R` 刷新一次页面，设置里就出现「界面透明度」。
+
+等价命令：
+
+```bash
+dsh plugin add dsh-panel-opacity
+```
+
+下载慢或超时就点对话框里的**安装源**，切到「中国大陆镜像源」——npmmirror 上已有同步副本。
+
+### 方式二：本地目录
+
+想离线装、或者改了代码装自己那份：
 
 ```bash
 git clone https://github.com/SYFabric/dsh-panel-opacity.git
 ```
 
+也可以直接取 [Releases](https://github.com/SYFabric/dsh-panel-opacity/releases/latest) 里的 zip 解压，得到 `dsh-panel-opacity/` 目录。
+
 然后让 DSH 装上这个目录：
 
-- **用 Agent**：让它调用 `plugin_manager`，`action: install_bundle`，`target` 填绝对路径，例如
+- **用 Agent**：调用 `plugin_manager`，`action: install_bundle`，`target` 填绝对路径，例如
   `D:\plugins\dsh-panel-opacity`
 - **手动**：把这个目录放进 profile 的 `node_modules`（或用 pnpm link），并在 profile 的组合补丁里加一行：
 
@@ -72,17 +81,15 @@ git clone https://github.com/SYFabric/dsh-panel-opacity.git
         name: 'dsh-panel-opacity'
   ```
 
-装好后**刷新一次页面**（Ctrl+R），设置里就有「界面透明度」了。
+### 方式三：Git 地址直装
 
-### 方式二：git 直装
+在**添加插件**输入框里贴仓库地址：
 
-如果所在的 DSH 版本支持把 git spec 直接交给包管理器：
-
-```json
-"dsh-panel-opacity": "github:SYFabric/dsh-panel-opacity"
+```
+git+https://github.com/SYFabric/dsh-panel-opacity.git
 ```
 
-> 这条路径依赖 pnpm 的 `github:` 协议和 `install_bundle` 对 spec 的透传，**未在本机实测**。装不上就走方式一。
+适合想跟仓库最新提交、不等 npm 发版的情况。
 
 ---
 

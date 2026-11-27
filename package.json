@@ -1,6 +1,6 @@
-﻿{
+{
   "name": "dsh-panel-opacity",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "description": "Separate opacity sliders for the chat column, the composer, the Windows title bar and the sidebar column.",
   "keywords": [

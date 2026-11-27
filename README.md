@@ -37,7 +37,7 @@ DSH 原本只有**一个**底色 token 在管这三块：
 
 ## 安装
 
-已发布到 npm：**`dsh-panel-opacity@1.0.1`**
+已发布到 npm：**`dsh-panel-opacity@1.0.2`**
 
 插件本质是一个 bundle 包：`package.json` 里的 `dsh.bundle.patch` 指向 `cordis.patch.yml`，`dsh.client` 声明浏览器半侧入口。
 

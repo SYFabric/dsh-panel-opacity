@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Panel Opacity",
+    "description": "Independent opacity sliders for the chat column, the composer, the Windows title bar and the sidebar column."
+  },
+  "nav": "Panel opacity",
+  "intro": "Each surface is independent. 100% is fully opaque; lower values reveal more of what is behind.",
+  "hint": "The chat column and sidebar only show a wallpaper when a background plugin supplies one.",
+  "chat": "Chat column",
+  "chatDesc": "The center conversation column.",
+  "input": "Composer",
+  "inputDesc": "The bottom input card, plus attachment cards inside the input area.",
+  "top": "Title bar",
+  "topDesc": "The draggable strip at the very top of the window.",
+  "side": "Sidebar",
+  "sideDesc": "The whole left navigation column.",
+  "reset": "Reset to defaults",
+  "resetNote": "Defaults: chat 74%, composer 100%, title bar 74%, sidebar 35%."
+}
